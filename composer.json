@@ -55,7 +55,8 @@
       "Tigress\\": "src/",
       "Controller\\": "src/controllers/",
       "Model\\": "src/models/",
-      "Repository\\": "src/repositories/"
+      "Repository\\": "src/repositories/",
+      "Service\\": "src/services/"
     }
   }
 }
