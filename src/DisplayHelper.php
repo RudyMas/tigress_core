@@ -25,7 +25,7 @@ use Twig\TwigFunction;
  * @author Rudy Mas <rudy.mas@rudymas.be>
  * @copyright 2024-2026 Rudy Mas (https://rudymas.be)
  * @license Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
- * @version 2026.09.14.0
+ * @version 2026.11.09.0
  * @package Tigress\DisplayHelper
  */
 class DisplayHelper
@@ -40,7 +40,7 @@ class DisplayHelper
      */
     public static function version(): string
     {
-        return '2026.09.14';
+        return '2026.11.09';
     }
 
     /**
@@ -226,8 +226,13 @@ class DisplayHelper
             if (!isset($purifiers[$profile])) {
                 $config = HTMLPurifier_Config::createDefault();
                 match ($profile) {
+                    'lists' => $config->set('HTML.Allowed', 'b,i,u,ul,ol,li,br'),
                     'links' => $config->set('HTML.Allowed', 'b,i,u,a[href],br'),
                     'images' => $config->set('HTML.Allowed', 'b,i,u,img[src|alt|width|height],br'),
+                    'lists_links' => $config->set('HTML.Allowed', 'b,i,u,ul,ol,li,a[href],br'),
+                    'lists_images' => $config->set('HTML.Allowed', 'b,i,u,ul,ol,li,img[src|alt|width|height],br'),
+                    'links_images' => $config->set('HTML.Allowed', 'b,i,u,a[href],img[src|alt|width|height],br'),
+                    'full' => $config->set('HTML.Allowed', 'b,i,u,ul,ol,li,a[href],img[src|alt|width|height],br'),
                     default => $config->set('HTML.Allowed', 'b,i,u,br'),
                 };
 
