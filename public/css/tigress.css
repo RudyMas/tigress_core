@@ -1,4 +1,4 @@
-/* version: 2025.10.20 */
+/* version: 2026.12.01 */
 * {
     margin: 0;
     padding: 0;
@@ -612,6 +612,26 @@ fieldset legend {
 
 .kerst-1-text {
     color: #B51E31 !important;
+}
+
+.go-next {
+    background: #EDAC1E;
+}
+
+.go-next-1 {
+    border: 2px solid #EDAC1E;
+}
+
+.go-next-1 .label {
+    color: #DBDBDB;
+}
+
+.go-next-1 i {
+    color: #DBDBDB;
+}
+
+.go-next-1-text {
+    color: #EDAC1E !important;
 }
 
 /* Default CSS for alert */
