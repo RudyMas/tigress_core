@@ -614,24 +614,64 @@ fieldset legend {
     color: #B51E31 !important;
 }
 
-.go-next {
+.go-next-y {
     background: #EDAC1E;
 }
 
-.go-next-1 {
+.go-next-y-1 {
     border: 2px solid #EDAC1E;
 }
 
-.go-next-1 .label {
+.go-next-y-1 .label {
     color: #DBDBDB;
 }
 
-.go-next-1 i {
+.go-next-y-1 i {
     color: #DBDBDB;
 }
 
-.go-next-1-text {
+.go-next-y-1-text {
     color: #EDAC1E !important;
+}
+
+.go-next-g {
+    background: #B6BF33;
+}
+
+.go-next-g-1 {
+    border: 2px solid #B6BF33;
+}
+
+.go-next-g-1 .label {
+    color: #DBDBDB;
+}
+
+.go-next-g-1 i {
+    color: #DBDBDB;
+}
+
+.go-next-g-1-text {
+    color: #B6BF33 !important;
+}
+
+.go-next-r {
+    background: #BC2457;
+}
+
+.go-next-r-1 {
+    border: 2px solid #BC2457;
+}
+
+.go-next-r-1 .label {
+    color: #DBDBDB;
+}
+
+.go-next-r-1 i {
+    color: #DBDBDB;
+}
+
+.go-next-r-1-text {
+    color: #BC2457 !important;
 }
 
 /* Default CSS for alert */
