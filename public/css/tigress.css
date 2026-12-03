@@ -1,4 +1,4 @@
-/* version: 2026.12.01 */
+/* version: 2026.12.03 */
 * {
     margin: 0;
     padding: 0;
@@ -294,6 +294,10 @@ fieldset legend {
     color: #DBDBDB !important;
 }
 
+.white-1-icon {
+    color: #DBDBDB !important;
+}
+
 .red {
     background: #bc1c48;
 }
@@ -311,6 +315,10 @@ fieldset legend {
 }
 
 .red-1-text {
+    color: #bc1c48 !important;
+}
+
+.red-1-icon {
     color: #bc1c48 !important;
 }
 
@@ -334,6 +342,10 @@ fieldset legend {
     color: #00a9ec !important;
 }
 
+.blue-1-icon {
+    color: #00a9ec !important;
+}
+
 .blue-2 {
     border: 2px solid #04CBA2;
 }
@@ -350,6 +362,10 @@ fieldset legend {
     color: #04CBA2 !important;
 }
 
+.blue-2-icon {
+    color: #04CBA2 !important;
+}
+
 .col2 {
     border: 2px solid #cc6633;
 }
@@ -362,14 +378,18 @@ fieldset legend {
     color: #DBDBDB;
 }
 
-.col3 {
-    border: 2px solid #D8BB26;
-}
 
 .col2-text {
     color: #cc6633 !important;
 }
 
+.col2-icon {
+    color: #cc6633 !important;
+}
+
+.col3 {
+    border: 2px solid #D8BB26;
+}
 .col3 .label {
     color: #DBDBDB;
 }
@@ -379,6 +399,10 @@ fieldset legend {
 }
 
 .col3-text {
+    color: #D8BB26 !important;
+}
+
+.col3-icon {
     color: #D8BB26 !important;
 }
 
@@ -395,6 +419,9 @@ fieldset legend {
 }
 
 .col4-text {
+    color: #03C532 !important;
+}
+.col4-icon {
     color: #03C532 !important;
 }
 
@@ -418,6 +445,10 @@ fieldset legend {
     color: #FF520E !important;
 }
 
+.orange-1-icon {
+    color: #FF520E !important;
+}
+
 .orange-red {
     background: orangered;
 }
@@ -435,6 +466,10 @@ fieldset legend {
 }
 
 .orange-red-1-text {
+    color: orangered !important;
+}
+
+.orange-red-1-icon {
     color: orangered !important;
 }
 
@@ -458,6 +493,10 @@ fieldset legend {
     color: #0e5d30 !important;
 }
 
+.green-1-icon {
+    color: #0e5d30 !important;
+}
+
 .purple {
     background: #663399;
 }
@@ -475,6 +514,10 @@ fieldset legend {
 }
 
 .purple-1-text {
+    color: #663399 !important;
+}
+
+.purple-1-icon {
     color: #663399 !important;
 }
 
@@ -498,6 +541,10 @@ fieldset legend {
     color: #a885cc !important;
 }
 
+.light-purple-1-icon {
+    color: #a885cc !important;
+}
+
 .gray, .grey {
     border: 1px solid #4E4E4D;
 }
@@ -511,6 +558,10 @@ fieldset legend {
 }
 
 .gray-text, .grey-text {
+    color: #4E4E4D !important;
+}
+
+.gray-icon, .grey-icon {
     color: #4E4E4D !important;
 }
 
@@ -534,6 +585,10 @@ fieldset legend {
     color: #78d204 !important;
 }
 
+.green-bright-1-icon {
+    color: #78d204 !important;
+}
+
 .blue-nav {
     background: #25478e;
 }
@@ -551,6 +606,10 @@ fieldset legend {
 }
 
 .blue-nav-1-text {
+    color: #25478e !important;
+}
+
+.blue-nav-1-icon {
     color: #25478e !important;
 }
 
@@ -574,6 +633,10 @@ fieldset legend {
     color: #FFB400 !important;
 }
 
+.yellow-1-icon {
+    color: #FFB400 !important;
+}
+
 .brown {
     background: #744021;
 }
@@ -591,6 +654,10 @@ fieldset legend {
 }
 
 .brown-1-text {
+    color: #744021 !important;
+}
+
+.brown-1-icon {
     color: #744021 !important;
 }
 
@@ -614,6 +681,10 @@ fieldset legend {
     color: #B51E31 !important;
 }
 
+.kerst-1-icon {
+    color: #B51E31 !important;
+}
+
 .go-next-y {
     background: #EDAC1E;
 }
@@ -631,6 +702,10 @@ fieldset legend {
 }
 
 .go-next-y-1-text {
+    color: #EDAC1E !important;
+}
+
+.go-next-y-1-icon {
     color: #EDAC1E !important;
 }
 
@@ -654,6 +729,10 @@ fieldset legend {
     color: #B6BF33 !important;
 }
 
+.go-next-g-1-icon {
+    color: #B6BF33 !important;
+}
+
 .go-next-r {
     background: #BC2457;
 }
@@ -671,6 +750,10 @@ fieldset legend {
 }
 
 .go-next-r-1-text {
+    color: #BC2457 !important;
+}
+
+.go-next-r-1-icon {
     color: #BC2457 !important;
 }
 
